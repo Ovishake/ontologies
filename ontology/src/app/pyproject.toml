@@ -1,0 +1,17 @@
+[project]
+name = "ontology-app"
+version = "0.1.0"
+description = "CMT Terminology Explorer (Databricks App)"
+requires-python = ">=3.12"
+dependencies = [
+    "databricks-sdk>=0.164.0",
+    "databricks-sql-connector>=4.0",
+    "networkx>=3.2",
+    "plotly>=5.24",
+    "rdflib>=7.6.0",
+    "streamlit>=1.50",
+    "streamlit-flow-component>=1.6.1",
+]
+
+[tool.uv]
+package = false
